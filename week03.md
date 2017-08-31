@@ -22,3 +22,9 @@ ArrayList<...> -name- = new ArrayList(); //create arraylist
 dotView.clearDot(); //clear arraylist
 
 Color.rgb(r, g, b) //code color
+
+public boolean onTouchEvent(MotionEvent event) { //ได้ตำแหน่งจุดที่แตะลงบนหน้าจอมาวาดจุด
+        this.listener.onTouch(this, event);
+
+        return super.onTouchEvent(event);
+    }
